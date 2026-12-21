@@ -27,3 +27,7 @@ This project helped me gain practical experience in designing interactive dashbo
 
 ## Project Status
 Completed — E-commerce Sales Analysis Dashboard.
+
+## Dashboard Preview
+
+![Power BI Dashboard](Ecommerce_Sales_Dasboard.png)
