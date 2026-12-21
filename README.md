@@ -30,4 +30,4 @@ Completed — E-commerce Sales Analysis Dashboard.
 
 ## Dashboard Preview
 
-![Power BI Dashboard](Ecommerce_Sales_Dasboard.png)
+![Power BI Dashboard](Ecommerce_Sales_Dashboard.png)
